@@ -5,7 +5,7 @@ The Aquifer CLI has a `create` command, which, when run, will create a directory
 
 * `aquifer create --help` - returns helpful documentation.
 * `aquifer create myWebsiteName` - Creates a folder called `myWebsiteName` in the current working directory, and scaffolds a drush make Drupal workflow inside.
-* `aquifer create myWebsiteName --config /path/to/config.json` - Creates a folder called `myWebsiteName` in the current working directory, and uses the config.json to scaffold a drush make Drupal workflow inside.
+* `aquifer create myWebsiteName --config /path/to/config.json` - Creates a folder called `myWebsiteName` in the current working directory, and uses the `config.json` to scaffold a drush make Drupal workflow inside.
 
 ## Passing in a config file
 As mentioned previously, `aquifer create` accepts a `--config` or `-c` flag that takes a path to a config JSON file. When supplied, this JSON file will be used to scaffold the drush make work flow. This allows one to have complete control over the names of every folder or file within the project. Here's an example config.json file:
