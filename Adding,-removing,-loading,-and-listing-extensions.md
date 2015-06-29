@@ -7,6 +7,7 @@ When you have found an extension that you would like to install, make sure the e
 
 `aquifer extension-add extension-npm-module-name`
 
+### Configuring extensions
 Aquifer will download the npm module extension, and add it as a dependency in the `extensions` property in `aquifer.json`. Configurations for each extension should be added to the extension's property in `aquifer.json` as an object, like so:
 
 ```javascript
@@ -28,7 +29,7 @@ Aquifer will download the npm module extension, and add it as a dependency in th
       "features": "modules/features"
     }
   },
-  "extensions": {
+  "extensions": { // This holds a list of the installed and enabled extensions.
     "aquifer-vagrant": { // This is the extension holding commands that should be configured.
       "deploy-vagrant": { // This is the command to which these configs belong.
         ip: "192.168.10.20", 
@@ -37,3 +38,29 @@ Aquifer will download the npm module extension, and add it as a dependency in th
     }
   }
 ```
+
+### Installing dev (local) extensions
+If you are creating your own extension, you may find it useful to install the extension locally, especially if the module has not yet been added to the npm repository. To do so, simply pass the path to your npm module in the parameter for `aquifer extension-add` instead of the npm module name, like so:
+
+`aquifer extension-add ~/Development/my-test-extension`
+
+This technique is especially useful if you want to make an extension specific to a single project, and do not want to publish the extension to npm. You can simply add the extension in a folder within your project, and use `aquifer extension-add` to make the extension available within the project's CLI.
+
+## Uninstalling extensions
+Extensions can be uninstalled and removed from your project by running this command:
+
+`aquifer extension-remove extension-npm-module-name`
+
+Once this is done, the extension and it's configurations will no longer be in the project's `aquifer.json` file, and the extension will not add commands to your project's CLI.
+
+## Loading extensions
+Extensions are excluded from your project's git repository (see `.gitignore` file). So, if you're checking out an Aquifer project and someone else has added extensions, you'll need to tell Aquifer to load those extensions into your local instance of the project. This can be done by running:
+
+`aquifer extension-load`
+
+Aquifer will go through the list of installed extensions, download/install them, and let you know when it's done.
+
+## Listing extensions
+If you would like to see all of the extensions installed in your current project, simply run:
+
+`aquifer extensions`
