@@ -5,4 +5,4 @@ Welcome to the Aquifer wiki! Select one of the following topics to learn more ab
 3. [Creating Aquifer Projects](/aquifer/aquifer/wiki/Creating-Aquifer-Projects)
 4. [Building a Drupal site root](/aquifer/aquifer/wiki/Building-a-Drupal-site-root)
 5. [Installing/refreshing a Drupal site](/aquifer/aquifer/wiki/Installing-refreshing-a-Drupal-site)
-6. [Installing, removing, loading, and listing extensions](/aquifer/aquifer/wiki/Installing,-removing,-loading,-and-listing-extensions)
+6. [Adding, removing, loading, and listing extensions](/aquifer/aquifer/wiki/Adding,-removing,-loading,-and-listing-extensions)
