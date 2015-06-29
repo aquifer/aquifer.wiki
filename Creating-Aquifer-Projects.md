@@ -10,7 +10,7 @@ The Aquifer CLI has a `create` command, which, when run, will create a directory
 ## Passing in a config file
 As mentioned previously, `aquifer create` accepts a `--config` or `-c` flag that takes a path to a config JSON file. 
 
-When supplied, this JSON file will be used to scaffold the project. File and folder names will be created based on what is specified in the passed-in file, allowing one to have complete control over the source tree structure of the entire project. Here's an example config.json file:
+When supplied, this JSON file will be used to scaffold the project. File and folder names will be created based on what is specified in the passed-in file, allowing one to have complete control over the source tree structure of the entire project. Here's an example `config.json` file:
 
 ```javascript
 {
