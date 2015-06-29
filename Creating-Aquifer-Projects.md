@@ -32,4 +32,6 @@ When supplied, this JSON file will be used to scaffold the project. File and fol
     }
   }
 }
-``` 
+```
+
+When the Aquifer project is created and scaffolded, these settings will be stored in an `aquifer.json` file. It should be noted that you should NOT change these values after initial scaffolding. Doing so will break various parts of the CLI, as it relies on this file to know how the project is structured.
