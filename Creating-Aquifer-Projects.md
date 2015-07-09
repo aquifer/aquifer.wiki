@@ -1,7 +1,7 @@
 Creating Aquifer projects is very simple, as Aquifer ships with an easy-to-use but highly configurable scaffolding tool.
 
 ## Using `aquifer create`
-The Aquifer CLI has a `create` command, which, when run, will create a directory, and scaffold a drush make Drupal workflow in the folder. It takes one parameter, which should represent the machine name of your project. This command also allows you to pass in a config file that specifies how the project should be scaffolded. 
+The Aquifer CLI has a `create` command. When this command is run, it will create a directory, and scaffold a drush make Drupal workflow in the folder. It takes one parameter, which should represent the machine name of your project. This command also allows you to pass in a config file that specifies how the project should be scaffolded. 
 
 * `aquifer create --help` - returns helpful documentation.
 * `aquifer create myWebsiteName` - Creates a folder called `myWebsiteName` in the current working directory, and scaffolds a drush make Drupal site root.
