@@ -3,9 +3,16 @@ Aquifer is a very pluggable tool, and allows extensions in the form of npm modul
 Extensions can add tools such as deployment options and coding standards sniffers to the CLI, and once each extension has been installed, it can be configured via the `aquifer.json` file at will. For documentation on configuring extensions, please refer to the documentation that is (or should be) available in the README file within each extension. 
 
 ## Installing extensions
-When you have found an extension that you would like to install, make sure the extension is published to [npm](http://npmjs.org), and then run the following command:
+Installing extensions is very simple. You can add extensions from local directories, git repositories, and from the NPM repository.
 
+### Add extension that is published to NPM
 `aquifer extension-add extension-npm-module-name`
+
+### Add local extension
+`aquifer extension-add extension-name -s /path/to/extension-name`
+
+### Add extension from git repository
+`aquifer extension-add extension-name -s git+ssh://git@github.com/username/reponame
 
 ### Configuring extensions
 Aquifer will download the npm module extension, and add it as a dependency in the `extensions` property in `aquifer.json`. Configurations for each extension should be added to the extension's property in `aquifer.json` as an object, like so:
