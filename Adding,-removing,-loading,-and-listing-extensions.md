@@ -12,7 +12,7 @@ Installing extensions is very simple. You can add extensions from local director
 `aquifer extension-add extension-name -s /path/to/extension-name`
 
 ### Add extension from git repository
-`aquifer extension-add extension-name -s git+ssh://git@github.com/username/reponame
+`aquifer extension-add extension-name -s git+ssh://git@github.com/username/reponame`
 
 ### Configuring extensions
 Aquifer will download the npm module extension, and add it as a dependency in the `extensions` property in `aquifer.json`. Configurations for each extension should be added to the extension's property in `aquifer.json` as an object, like so:
