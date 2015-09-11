@@ -5,7 +5,7 @@ This command constructs a Drupal site root in the build directory that is set in
 
 * `aquifer build`
 
-## The lock file
+## Locking dependencies
 By default, Aquifer utilizes drush make lock files to ensure that everyone on your team is building with the same dependencies and versions. After you run `aquifer build` for the first time, you will notice that a `drupal.make.lock` file is also generated in your project root. This file will contain fully resolved versions of the contrib projects defined in the `drupal.make` file and will be the make file that is used for subsequent builds.
 
 `aquifer build` provides a couple of options to assist you when developing using the lock file:
