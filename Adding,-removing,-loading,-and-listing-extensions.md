@@ -65,7 +65,7 @@ Once this is done, the extension and it's configurations will no longer be in th
 Extensions are excluded from your project's git repository (see `.gitignore` file). So, if you're checking out an Aquifer project and someone else has added extensions, you'll need to tell Aquifer to load those extensions into your local instance of the project. This can be done by running:
 
 ```
-$ aquifer extension-load
+$ aquifer extensions-load
 ```
 
 Aquifer will go through the list of installed extensions, download/install them, and let you know when it's done.
