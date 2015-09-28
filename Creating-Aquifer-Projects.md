@@ -5,10 +5,10 @@ The Aquifer CLI has a `create` command. When this command is run, it will create
 
 * `aquifer create --help` - returns helpful documentation.
 * `aquifer create myWebsiteName` - Creates a folder called `myWebsiteName` in the current working directory, and scaffolds a drush make Drupal site root.
-* `aquifer create myWebsiteName --config /path/to/config.json` - Creates a folder called `myWebsiteName` in the current working directory, and uses the `config.json` to scaffold a drush make Drupal site root.
+* `aquifer create myWebsiteName --config_file /path/to/config.json` - Creates a folder called `myWebsiteName` in the current working directory, and uses the `config.json` to scaffold a drush make Drupal site root.
 
 ## Passing in a config file
-As mentioned previously, `aquifer create` accepts a `--config` or `-c` flag that takes a path to a config JSON file. 
+As mentioned previously, `aquifer create` accepts a `--config_file` or `-c` flag that takes a path to a config JSON file. 
 
 When supplied, this JSON file will be used to scaffold the project. File and folder names will be created based on what is specified in the passed-in file, allowing one to have complete control over the source tree structure of the entire project. Here's an example `config.json` file:
 
