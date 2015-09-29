@@ -1,6 +1,6 @@
 Aquifer is a very pluggable tool, and allows extensions in the form of npm modules to be created and installed at will. The CLI contains a great set of tools that allow you to add, remove, re-load, and list extensions.
 
-Extensions can add tools such as deployment options and coding standards sniffers to the CLI, and once each extension has been installed, it can be configured via the `aquifer.json` file at will. For documentation on configuring extensions, please refer to the documentation that is (or should be) available in the README file within each extension. 
+Extensions can add tools such as deployment options and coding standards sniffers to the CLI. Once an extension has been installed, it can be configured via the `aquifer.json` file. For documentation on configuring extensions, please refer to the documentation that is (or should be) available in the README file within each extension. 
 
 ## Installing extensions
 Installing extensions is very simple. You can add extensions from local directories, git repositories, and from the NPM repository.
